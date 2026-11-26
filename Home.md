@@ -30,5 +30,5 @@ Keokham Rayan | Membre
 <li><a href="https://refactoring.guru/design-patterns/observer">Refactoring Guru - Observer</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
-</html># 🛠️ WIKI DESIGN PATTERN
+
 
