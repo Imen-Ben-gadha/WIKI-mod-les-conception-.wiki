@@ -20,8 +20,8 @@ Keokham Rayan | Membre
 <hr>
 <h2>📚 Les wikis</h2>
 <ul>
-<li><a href="https://claude.ai/chat/D%C3%A9corateur">🎁 Décorateur (Decorator)</a></li>
-<li><a href="https://claude.ai/chat/Observateur">👁️ Observateur (Observer)</a></li>
+<li><a href="https://fr.wikipedia.org/wiki/Wiki">🎁 Décorateur (Decorator)</a></li>
+<li><a href="https://fr.wikipedia.org/wiki/Wiki">👁️ Observateur (Observer)</a></li>
 </ul>
 <hr>
 <h2>📖 Sources</h2>
