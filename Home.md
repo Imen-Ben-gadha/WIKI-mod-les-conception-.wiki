@@ -39,7 +39,7 @@ Chaque wiki doit suivre le plan suivant :
 <hr>
 <h2>📚 Les wikis</h2>
 <ul>
-<li><a href="https://fr.wikipedia.org/wiki/D%C3%A9corateur_(patron_de_conception)">🎁 Décorateur (Decorator)</a></li>
+<li><a href="https://github.com/Imen-Ben-gadha/WIKI-mod-les-conception-/wiki/Décorateur">🎁 Décorateur (Decorator)</a></li>
 <li><a href="https://fr.wikipedia.org/wiki/Observateur_%28patron_de_conception%29">👁️ Observateur (Observer)</a></li>
 </ul>
 <hr>
