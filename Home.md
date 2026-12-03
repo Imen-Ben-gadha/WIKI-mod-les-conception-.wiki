@@ -20,8 +20,9 @@ Keokham Rayan | Membre
 <hr>
 <h2>📚 Les wikis</h2>
 <ul>
-<li><a href="https://fr.wikipedia.org/wiki/Wiki">🎁 Décorateur (Decorator)</a></li>
-<li><a href="https://fr.wikipedia.org/wiki/Wiki">👁️ Observateur (Observer)</a></li>
+<li><a href="https://refactoring.guru/fr/design-patterns/decorator">🎁 Décorateur Guru (Decorator)</a></li>
+<li><a href="https://fr.wikipedia.org/wiki/D%C3%A9corateur_(patron_de_conception)">🎁 Décorateur (Decorator)</a></li>
+<li><a href="https://fr.wikipedia.org/wiki/Observateur_%28patron_de_conception%29">👁️ Observateur (Observer)</a></li>
 </ul>
 <hr>
 <h2>📖 Sources</h2>
