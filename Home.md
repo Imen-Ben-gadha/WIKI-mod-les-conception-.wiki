@@ -34,6 +34,7 @@ Chaque wiki doit suivre le plan suivant :
 10. **Mise en œuvre** — Décrire les étapes pour implémenter le pattern dans un projet.
 11. **Implémentation** - Exemple d'implémentation du pattern dans le projet.
 11. **Conclusion** — Résumer l'intérêt du pattern et ses principaux apports.
+12. **Sources** - Citez les sources la team peace 
 ---
 
 
