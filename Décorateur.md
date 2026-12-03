@@ -1,1 +1,1 @@
-ef
+Idée : Le décorateur est un modèle de conception qui permet de simplifier l'héritage des méthodes et il s'agit d'une classe intermédiaire entre la classe la fille et la classe mère. Donc la classe fille va utiliser les méthodes de la classe mère mais aussi du décorateur.
