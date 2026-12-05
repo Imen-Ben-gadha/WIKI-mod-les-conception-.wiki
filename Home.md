@@ -22,18 +22,39 @@ Keokham Rayan | Membre
  
 Chaque wiki doit suivre le plan suivant :
  
-1. **Introduction** — Présenter brièvement le pattern, son type (structure/comportement) et ses autres noms.
-2. **Problématique** — Décrire le problème concret que ce pattern résout. Montrer pourquoi les approches classiques (héritage, etc.) ne suffisent pas.
-3. **Définition du pattern** — Donner une définition claire et une analogie simple du monde réel.
-4. **Contexte d'utilisation** — Dans quelles situations ce pattern est adapté.
-5. **Avantages / Inconvénients** — Lister les points forts et les limites du pattern.
-6. **Principe de base** — Expliquer le mécanisme fondamental sur lequel repose le pattern.
-7. **Éléments du design pattern** — Décrire chaque composant de la structure (interface, classes concrètes, etc.).
-8. **Cas d'utilisations courants** — Donner des exemples concrets du monde réel où ce pattern est utilisé.
-9. **Exemple d'utilisation** — Fournir un exemple de code (pseudocode) illustrant le pattern.
-10. **Mise en œuvre** — Décrire les étapes pour implémenter le pattern dans un projet.
-11. **Implémentation** - Exemple d'implémentation du pattern dans le projet.
-11. **Conclusion** — Résumer l'intérêt du pattern et ses principaux apports.
+
+## 1. Introduction
+Présenter le pattern (type structurel, alias : *Decorator* / *Wrapper*), son idée générale en 3-4 phrases, et citer le GoF.
+
+## 2. Problématique
+Poser un problème concret (ex : notifications email → ajouter SMS, Slack…). Montrer que l'héritage crée une explosion de sous-classes. Ne pas donner la solution ici.
+
+## 3. Définition du pattern
+Définition formelle + une analogie du monde réel (ex : couches de vêtements). Citer la source.
+
+## 4. Contexte d'utilisation
+Quand utiliser le Décorateur : ajout de comportements au runtime, héritage impossible, principe ouvert/fermé. Donner 1-2 exemples concrets (Java I/O, notifications…).
+
+## 5. Avantages / Inconvénients
+Tableau ou deux listes. Avantages : flexibilité, pas d'explosion de classes, principes SOLID. Inconvénients : lisibilité, ordre des décorateurs, config complexe.
+
+## 6. Structure du pattern
+Diagramme UML + décrire les 4 composants : Component (interface), ConcreteComponent, BaseDecorator (abstrait), ConcreteDecorator(s). Montrer le lien de composition.
+
+## 7. Principe de fonctionnement
+Expliquer étape par étape : objet de base → wrappé par un décorateur → empilable. Schéma type poupées russes. Pas de code ici.
+
+## 8. Cas d'utilisations courants
+3-5 exemples concrets : Java I/O Streams, notifications, GUI, compression/chiffrement, logging. 1-2 phrases par cas, pas de code.
+
+## 9. Implémentation en Java
+Code Java complet et commenté illustrant le pattern (exigence du PDF). Montrer les 4 composants + un Main avec empilement. Afficher le résultat attendu en console.
+
+## 10. Conclusion
+Résumé en 4-5 phrases : apports, quand l'utiliser, limites, lien avec d'autres patterns (Composite, Proxy).
+
+## 11. Sources
+Citer systématiquement (exigence du PDF) : GoF (1994), Freeman (2004), Refactoring Guru, + autres.
 ---
 
 
