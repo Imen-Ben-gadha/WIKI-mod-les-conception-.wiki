@@ -65,13 +65,7 @@ Citer systématiquement (exigence du PDF) : GoF (1994), Freeman (2004), Refactor
 <li><a href="https://fr.wikipedia.org/wiki/Observateur_%28patron_de_conception%29">👁️ Observateur (Observer)</a></li>
 </ul>
 <hr>
-<h2>📖 Sources</h2>
-<ul>
-<li><a href="https://refactoring.guru/design-patterns/decorator">Refactoring Guru - Decorator</a></li>
-<li><a href="https://refactoring.guru/design-patterns/observer">Refactoring Guru - Observer</a></li>
-<li><a href="https://cs108.epfl.ch/archive/26/c/PAT2/PAT2-notes.pdf">Archive - Observateur</a></li>
-</ul></body></html><!--EndFragment-->
-</body>
+
 
 Voici les liens vers les différentes parties de notre Wiki :
 
