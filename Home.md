@@ -55,7 +55,7 @@ Résumé en 4-5 phrases : apports, quand l'utiliser, limites, lien avec d'autres
 
 ## 11. Sources
 Citer systématiquement (exigence du PDF) : GoF (1994), Freeman (2004), Refactoring Guru, + autres.
----
+
 
 
 <hr>
