@@ -73,4 +73,12 @@ Citer systématiquement (exigence du PDF) : GoF (1994), Freeman (2004), Refactor
 </ul></body></html><!--EndFragment-->
 </body>
 
+Voici les liens vers les différentes parties de notre Wiki :
+
+[1. Décorateur (Decorator) — Modèle structurel](Décorateur)
+
+[2. Observateur (Observer) — Modèle comportemental](Observateur)
+
+[3. Sources et références](Sources)
+
 
